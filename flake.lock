@@ -332,11 +332,11 @@
     "heretic-lisp": {
       "flake": false,
       "locked": {
-        "lastModified": 1794171538,
-        "narHash": "sha256-xuOZmp+qQ3Ohi3JQm1wvCqq3fAlMJOWIW64WExAH448=",
+        "lastModified": 1795610886,
+        "narHash": "sha256-sQ0JLhGHnVipDD4Yo5rljT4ZqKnTlnIA8VF+yowI1h8=",
         "ref": "refs/heads/main",
-        "rev": "1c6594617056133618144f3ceaa3e6d0950f11d6",
-        "revCount": 132,
+        "rev": "5004200a754804d709079a2e11dae60e53c60011",
+        "revCount": 150,
         "type": "git",
         "url": "https://codeberg.org/jzbor/heretic-lisp"
       },
@@ -352,11 +352,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794715309,
-        "narHash": "sha256-awkBBs5ctFKgEYjpNGpi3t/VqF589n5EWfdinRb2gNI=",
+        "lastModified": 1796790674,
+        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "a1293da7dd8e497e08d26173f97e2976b36a31ea",
+        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
         "type": "github"
       },
       "original": {
@@ -447,11 +447,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1794836071,
-        "narHash": "sha256-njvfXSWsHmGR7bdciYexC5d8lyOUbPhPEb2O5unZVOc=",
+        "lastModified": 1796888227,
+        "narHash": "sha256-QYNg+IH8UQf3bPBHB3GEcwYNhNCkaMoMn245D9kuUUA=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "12154b84d1a038bef9483009eb797a58bc1c2761",
+        "rev": "35f232827bffc742786c8e845299112491d5b58e",
         "type": "github"
       },
       "original": {
@@ -515,11 +515,11 @@
     },
     "nie": {
       "locked": {
-        "lastModified": 1792702573,
-        "narHash": "sha256-pc33boFexDIr5xzQ9uZPJzTNsjGLFQ7BQ+9IyRhRkZw=",
+        "lastModified": 1795004263,
+        "narHash": "sha256-DIfO4SDcs2diFKyBtIZs3ZUpmy96y9vHagEIxhqcGb0=",
         "ref": "refs/heads/main",
-        "rev": "380c60a20aa0dad1741b6c9367642a6da51b725e",
-        "revCount": 101,
+        "rev": "14b315c21aa3bf840e36f71045776f75f2e49730",
+        "revCount": 102,
         "type": "git",
         "url": "https://codeberg.org/jzbor/nie"
       },
@@ -577,11 +577,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794739050,
-        "narHash": "sha256-PCGNIyAydZcdUXCxEXTjrS1+wWS+k9E+ENqBkUK2Mpg=",
+        "lastModified": 1796554698,
+        "narHash": "sha256-HD+gzu9E9NDrh3T5CaZiCwP5JRKhu3PpNLgGcw9EtDk=",
         "owner": "Mic92",
         "repo": "nix-index-database",
-        "rev": "9bd074026d6db75b59aae8cd6071b5f2fe27a36c",
+        "rev": "8b44a868d76dad6f757029e918541b3803a3539d",
         "type": "github"
       },
       "original": {
@@ -675,11 +675,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794597451,
-        "narHash": "sha256-bUkc9dMpCFiJuuf5Efr7pnCDs5q18aA8zJah+MYZl9w=",
+        "lastModified": 1796906369,
+        "narHash": "sha256-vEeIESsXzY8A7cbv5ZdZ47ManqEcfrxcX6qUUvoxqQU=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "eb3c90bd715f7a9a28719bb014f53d309ccb2fc8",
+        "rev": "0837393fc236f9decb96b58db40e637cef852410",
         "type": "github"
       },
       "original": {
@@ -824,11 +824,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1794537146,
-        "narHash": "sha256-bTKSclXJAmo9qdxPedTBHUGr8awPr4BrbOoOutJsYIc=",
-        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
+        "lastModified": 1796541329,
+        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1119549.d5cc68339997/nixexprs.tar.xz?lastModified=1794537146&rev=d5cc6833999746cffdfe0598f7bc801a57b887a9"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -903,11 +903,11 @@
         "typst-packages": "typst-packages"
       },
       "locked": {
-        "lastModified": 1794171695,
-        "narHash": "sha256-XY40IubSW6ARvXNuDRAXKjRkZHinzY3ZvjMk3PUjoV4=",
+        "lastModified": 1796824923,
+        "narHash": "sha256-BVIsnVhpfDGU8zWZLNC7xeCsdp4GnY3ZDNyMHYKPweg=",
         "owner": "jzbor",
         "repo": "nix-parcels",
-        "rev": "89b6265a44b329e65ac7b29618ce9ada317f0e2d",
+        "rev": "2f1ebb373e4d9966664adf6f8f77805667f2051d",
         "type": "github"
       },
       "original": {
