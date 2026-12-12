@@ -133,4 +133,39 @@ in {
   };
   services.logind.settings.Login.LidSwitch = "suspend-then-hibernate";
   services.logind.settings.Login.PowerKey = "suspend-then-hibernate";
+
+
+  services.llama-cpp = {
+    enable = true;
+    package = pkgs.llama-cpp-vulkan;
+
+    settings.port = 8076;
+
+    # Takes care of downloading if model not present
+    settings.models-preset = (pkgs.formats.ini { }).generate "models-preset.ini" {
+      # Requires 8GB VRAM
+      "LFM2.5-8B-A1B" = {
+        # Extract from the model URL on HuggingFace
+        hf = "unsloth/LFM2.5-8B-A1B-GGUF:Q4_K_XL";
+
+        # Display name on llama UI
+        alias = "unsloth/LFM2.5-8B-A1B-GGUF";
+
+        # Optimization parameters
+        temp = "0.2";
+        repeat-penalty = "1.05";
+        top-k = "80";
+      };
+
+      "gpt-oss-20b" = {
+        # gpt-oss-20b-default = true;
+        hf-repo = "ggml-org/gpt-oss-20b-GGUF";
+      };
+
+      "Qwen4-35B-A3B" = {
+        # Extract from the model URL on HuggingFace
+        hf-repo = "ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M";
+      };
+    };
+  };
 }

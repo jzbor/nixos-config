@@ -42,6 +42,7 @@ with lib;
       inputs.parcels.packages.${system}.chimerautils
       janet
       jpm
+      lagrange
       lazygit
       librespeed-cli
       lucky-commit
