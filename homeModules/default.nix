@@ -42,6 +42,7 @@ with lib;
       inputs.parcels.packages.${system}.chimerautils
       janet
       jpm
+      jq
       lagrange
       lazygit
       librespeed-cli

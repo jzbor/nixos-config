@@ -40,11 +40,11 @@
     },
     "cf": {
       "locked": {
-        "lastModified": 1791144882,
-        "narHash": "sha256-XQaJj4oi+iN+6MgnYZzkIAFX1NmT1ZzPETSul5gHLPs=",
+        "lastModified": 1797470504,
+        "narHash": "sha256-MzQDy1kk0uWM8HG4LFoHne8H8y+xOADirJikVnoQybY=",
         "owner": "jzbor",
         "repo": "cornflakes",
-        "rev": "915033ba33142d1a6caabb79fb4edf4532cb6871",
+        "rev": "82aa6fd443bcea421d4a0a28091b1be386cbabf5",
         "type": "github"
       },
       "original": {

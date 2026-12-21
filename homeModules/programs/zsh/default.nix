@@ -75,6 +75,8 @@ in mkIf cfg.enable {
       nix-tree-all = "nix-tree $(find /nix/var/nix/gcroots -type l -readable | xargs readlink -f | sort -u)";
       nix-list-gc-roots = "find /nix/var/nix/gcroots -type l -readable | xargs readlink";
       lg = "lazygit";
+      llama-unload-all = "curl localhost:8076/models | jq -r '.data[] | .id' | xargs -I{} curl --json '{\"model\":\"{}\"}' localhost:8076/models/unload?wait=1 | jq";
+      llama-unload-idle = "curl localhost:8076/models | jq -r '.data[] | select(.status.value == \"sleeping\") | .id' | xargs -I{} curl --json '{\"model\":\"{}\"}' localhost:8076/models/unload?wait=1 | jq";
 
       build = "nie build";
       check = "nie check";

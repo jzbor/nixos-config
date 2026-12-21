@@ -23,7 +23,6 @@ let
     fd
     ripgrep
     tmux
-    wget
   ];
   manPackages = with pkgs; [
     man-pages
