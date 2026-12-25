@@ -46,7 +46,7 @@ in {
       port = 8076;
 
       models-max = 1;
-      sleep-idle-seconds = 120;
+      sleep-idle-seconds = 300;
       cache-ram = 0;
 
       # Takes care of downloading if model not present
@@ -127,6 +127,28 @@ in {
           presence-penalty = "1.5";
         };
       };
+    };
+  };
+
+  # Unload idle models every 15 minutes
+  systemd.timers."llama-cpp-unload-idle" = {
+    wantedBy = [ "timers.target" ];
+    timerConfig = {
+      OnBootSec = "15m";
+      OnUnitActiveSec = "15m";
+      Unit = "llama-cpp-unload-idle.service";
+    };
+  };
+  systemd.services."llama-cpp-unload-idle" = {
+    script = ''
+      set -eu
+      ${pkgs.curl}/bin/curl -sS localhost:8076/models \
+        | ${pkgs.jq}/bin/jq -r '.data[] | select(.status.value == "sleeping") | .id' \
+        | ${pkgs.findutils}/bin/xargs -I{} ${pkgs.curl}/bin/curl -sS --json '{"model":"{}"}' localhost:8076/models/unload?wait=1
+    '';
+    serviceConfig = {
+      Type = "oneshot";
+      User = "root";
     };
   };
 }
